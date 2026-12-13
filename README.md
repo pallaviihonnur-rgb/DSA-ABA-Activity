@@ -1,9 +1,9 @@
 # Problem Solving Using Data Structures and Algorithms
 
-**Subject:** Data Structures and Applications (BCSPCC313)
-**Semester:** III, Section D (2026-27)
-**Department:** Computer Science and Engineering, BIET, Davangere
-**Course Coordinator:** Dr. Vishwanath V K
+**Subject:** Data Structures and Applications (BCSPCC313)\
+**Semester:** III, Section D (2026-27)\
+**Department:** Computer Science and Engineering, BIET, Davangere\
+**Course Coordinator:** Dr. Vishwanath V K\
 
 ## Team Members
 - Medini S
